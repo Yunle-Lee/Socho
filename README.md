@@ -2,7 +2,8 @@
 
 > 一个手绘卡通风格的 AI 聊天伙伴——有 3D 小动物、勋章墙、属于你的"今日丝绸之路"。
 
-![Socho 截图](docs/screenshot.png)
+<img width="2557" height="1390" alt="image" src="https://github.com/user-attachments/assets/53284098-37fd-41d9-b39d-b2b473ae0d12" />
+
 
 ## ✨ 这是什么
 
@@ -27,6 +28,12 @@ Socho 是一个本地优先的 AI 对话应用。涂鸦手账风的界面里住�
 | 🧠 个性化记忆 | AI 可读取你的勋章/历程/待办等本地档案回答问题（可在设置中关闭） |
 | 📮 分享 | 生成手绘风"今日历程"分享卡 + 二维码，可导出 PNG |
 | 🖥 桌面版 | Electron 打包，免安装单文件 exe |
+<img width="658" height="629" alt="484f1bbdf95926d3758e49589b30dcc5" src="https://github.com/user-attachments/assets/e9711310-b621-4a57-8b06-05c251a64349" />
+
+<img width="1192" height="1195" alt="image" src="https://github.com/user-attachments/assets/12de0ae7-bffb-44e2-9bb1-dd16168a9a9c" />
+
+<img width="1918" height="1372" alt="image" src="https://github.com/user-attachments/assets/5191cdf4-585a-4d4c-8383-416fd388bf5e" />
+
 
 ## 🚀 快速开始
 
