@@ -45,16 +45,19 @@ function createWindow() {
     })
   }
 
-  win.loadURL('app://socho/index.html')
+  win.loadURL('app://socho/')
 }
 
 app.whenReady().then(() => {
-  // app://socho/* → dist/* 静态文件
+  // app://socho/* → dist/* 静态文件；文件不存在时回退 index.html（SPA 路由）
   protocol.handle('app', (req) => {
     const url = new URL(req.url)
     let p = decodeURIComponent(url.pathname)
     if (!p || p === '/') p = '/index.html'
-    return net.fetch(pathToFileURL(path.join(DIST_DIR, p)).toString())
+    const fs = require('fs')
+    let file = path.join(DIST_DIR, p)
+    if (!fs.existsSync(file)) file = path.join(DIST_DIR, 'index.html')
+    return net.fetch(pathToFileURL(file).toString())
   })
 
   createWindow()
